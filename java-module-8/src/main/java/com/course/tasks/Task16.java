@@ -17,6 +17,6 @@ public final class Task16 {
    */
   public static String orUnknown(Optional<String> value) {
     // TODO: реализуй (только Stream API, без for/if/reduce/parallel)
-    throw new UnsupportedOperationException("TODO: реализуй");
+      return value.orElse("unknown");
   }
 }

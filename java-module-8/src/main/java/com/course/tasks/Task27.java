@@ -1,6 +1,8 @@
 package com.course.tasks;
 
+import java.util.ArrayList;
 import java.util.List;
+import java.util.Optional;
 
 public final class Task27 {
 
@@ -14,6 +16,6 @@ public final class Task27 {
    */
   public static List<Integer> sortedDesc(List<Integer> numbers) {
     // TODO: реализуй (только Stream API, без for/if/reduce/parallel)
-    throw new UnsupportedOperationException("TODO: реализуй");
+    return Optional.ofNullable(numbers).orElse(new ArrayList<>()).stream().sorted().toList().reversed();
   }
 }

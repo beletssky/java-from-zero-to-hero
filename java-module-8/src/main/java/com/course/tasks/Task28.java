@@ -10,10 +10,12 @@ public final class Task28 {
    * Возвращает слова без дубликатов, сохраняя порядок первого появления.
    * Исходный список не модифицируется.
    *
-   * <p>Пример: {@code distinctOrdered(List.of("a", "b", "a", "c", "b")) -> ["a", "b", "c"]}
+   * Пример: distinctOrdered(List.of("a", "b", "a", "c", "b")) -> ["a", "b", "c"]
    */
+
   public static List<String> distinctOrdered(List<String> words) {
-    // TODO: реализуй (только Stream API, без for/if/reduce/parallel)
-    throw new UnsupportedOperationException("TODO: реализуй");
+    return words.stream()
+            .distinct()
+            .toList();
   }
 }

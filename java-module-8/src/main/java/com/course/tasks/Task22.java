@@ -9,17 +9,17 @@ public final class Task22 {
   private Task22() {}
 
   /**
-   * Ищет первого сотрудника с указанным именем в списке. Если совпадения нет — возвращает {@link Optional#empty()}.
+   * Ищет первого сотрудника с указанным именем в списке. Если совпадения нет — возвращает Optional.empty().
    *
-   * <p>Примеры:
-   * <ul>
-   *   <li>{@code findByName([Anna, Bob], "Anna") -> Optional.of(Anna)}</li>
-   *   <li>{@code findByName([Anna, Bob], "Kate") -> Optional.empty()}</li>
-   *   <li>{@code findByName([], "Anna") -> Optional.empty()}</li>
-   * </ul>
+   * Примеры:
+   *   findByName([Anna, Bob], "Anna") -> Optional.of(Anna)
+   *   findByName([Anna, Bob], "Kate") -> Optional.empty()
+   *   findByName([], "Anna") -> Optional.empty()
    */
+
   public static Optional<Employee> findByName(List<Employee> staff, String name) {
-    // TODO: реализуй (только Stream API, без for/if/reduce/parallel)
-    throw new UnsupportedOperationException("TODO: реализуй");
+    return staff.stream()
+            .filter(e -> name.equals(e.getName()))
+            .findFirst();
   }
 }

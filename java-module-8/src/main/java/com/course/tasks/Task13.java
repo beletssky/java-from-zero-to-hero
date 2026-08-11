@@ -11,8 +11,9 @@ public class Task13 {
    * Композицию нужно построить строго через Function.andThen.
    * Пример: plusOneThenDouble().apply(3) -> (3 + 1) * 2 = 8.
    */
+
   public static Function<Integer, Integer> plusOneThenDouble() {
-    // TODO: реализуй (только Stream API, без for/if/reduce/parallel)
-    throw new UnsupportedOperationException("TODO: реализуй");
+    Function<Integer, Integer> addOne = x -> x + 1;
+    return addOne.andThen(x -> x * 2);
   }
 }

@@ -9,13 +9,14 @@ public final class Task33 {
   /**
    * Возвращает суммарную длину всех строк в списке.
    *
-   * <p><b>{@code reduce} запрещён — используем {@code sum()}</b> на {@code IntStream}
-   * ({@code mapToInt(String::length).sum()}).
+   * reduce запрещён — используем sum() на IntStream (mapToInt(String::length).sum()).
    *
-   * <p>Пример: {@code totalLength(List.of("ab", "cde", "f")) -> 6}
+   * Пример: totalLength(List.of("ab", "cde", "f")) -> 6
    */
+
   public static int totalLength(List<String> words) {
-    // TODO: реализуй (только Stream API, без for/if/reduce/parallel)
-    throw new UnsupportedOperationException("TODO: реализуй");
+    return words.stream()
+            .mapToInt(String::length)
+            .sum();
   }
 }

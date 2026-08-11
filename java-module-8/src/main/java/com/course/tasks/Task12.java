@@ -13,8 +13,8 @@ public class Task12 {
    * java.util.Objects.requireNonNullElseGet(value, defaultSupplier).
    * Пример: orDefault(null, () -> "def") -> "def"; orDefault("x", () -> "def") -> "x".
    */
+
   public static String orDefault(String value, Supplier<String> defaultSupplier) {
-    // TODO: реализуй (только Stream API, без for/if/reduce/parallel)
-    throw new UnsupportedOperationException("TODO: реализуй");
+    return value != null ? value : defaultSupplier.get();
   }
 }

@@ -7,16 +7,14 @@ public final class Task15 {
   private Task15() {}
 
   /**
-   * Оборачивает потенциально {@code null} строку в {@link Optional} через {@link Optional#ofNullable(Object)}.
+   * Оборачивает потенциально null строку в Optional через Optional.ofNullable(Object).
    *
-   * <p>Примеры:
-   * <ul>
-   *   <li>{@code wrap(null).isEmpty() == true}</li>
-   *   <li>{@code wrap("hi").get() == "hi"}</li>
-   * </ul>
+   * Примеры:
+   *   wrap(null).isEmpty() == true
+   *   wrap("hi").get() == "hi"
    */
+
   public static Optional<String> wrap(String s) {
-    // TODO: реализуй (только Stream API, без for/if/reduce/parallel)
-    throw new UnsupportedOperationException("TODO: реализуй");
+    return Optional.ofNullable(s);
   }
 }

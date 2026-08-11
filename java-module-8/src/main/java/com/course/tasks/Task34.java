@@ -9,12 +9,14 @@ public final class Task34 {
   private Task34() {}
 
   /**
-   * Возвращает среднюю зарплату сотрудников или {@link OptionalDouble#empty()} для пустого списка.
+   * Возвращает среднюю зарплату сотрудников или OptionalDouble.empty() для пустого списка.
    *
-   * <p>Пример: сотрудники с зарплатами {@code [100, 200, 300]} → {@code OptionalDouble[200.0]}
+   * Пример: сотрудники с зарплатами [100, 200, 300] → OptionalDouble[200.0]
    */
+
   public static OptionalDouble averageSalary(List<Employee> staff) {
-    // TODO: реализуй (только Stream API, без for/if/reduce/parallel)
-    throw new UnsupportedOperationException("TODO: реализуй");
+    return staff.stream()
+            .mapToDouble(Employee::getSalary)
+            .average();
   }
 }

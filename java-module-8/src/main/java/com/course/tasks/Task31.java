@@ -8,15 +8,16 @@ public final class Task31 {
   private Task31() {}
 
   /**
-   * Возвращает {@code true}, если у каждого сотрудника возраст не меньше 18.
+   * Возвращает true, если у каждого сотрудника возраст не меньше 18.
    *
-   * <p>Внимание: для пустого списка возвращается {@code true} — это семантика {@code allMatch}
+   * Внимание: для пустого списка возвращается true — это семантика allMatch
    * ("пустое множество удовлетворяет любому предикату"). Подумай, почему это логично.
    *
-   * <p>Пример: {@code allAdults([Employee(age=25), Employee(age=30)]) -> true}
+   * Пример: allAdults([Employee(age=25), Employee(age=30)]) -> true
    */
+
   public static boolean allAdults(List<Employee> staff) {
-    // TODO: реализуй (только Stream API, без for/if/reduce/parallel)
-    throw new UnsupportedOperationException("TODO: реализуй");
+    return staff.stream()
+            .allMatch(e -> e.getAge() >= 18);
   }
 }

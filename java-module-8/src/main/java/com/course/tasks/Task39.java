@@ -1,6 +1,8 @@
 package com.course.tasks;
 
 import com.course.model.Employee;
+
+import java.util.Collections;
 import java.util.List;
 import java.util.Map;
 import java.util.stream.Collectors;
@@ -11,17 +13,15 @@ public final class Task39 {
 
   /**
    * Считает количество сотрудников в каждом отделе.
-   * Реализация основана на {@link Collectors#groupingBy(java.util.function.Function,
-   * java.util.stream.Collector)} с нисходящим коллектором {@link Collectors#counting()}.
+   * Реализация основана на Collectors.groupingBy с нисходящим коллектором Collectors.counting().
    *
-   * <p>Примеры:
-   * <ul>
-   *   <li>{@code countByDept([Alice/IT, Bob/IT, Carol/HR]) -> {"IT"=2, "HR"=1}}</li>
-   *   <li>{@code countByDept([]) -> {}}</li>
-   * </ul>
+   * Примеры:
+   *   countByDept([Alice/IT, Bob/IT, Carol/HR]) -> {"IT"=2, "HR"=1}
+   *   countByDept([]) -> {}
    */
+
   public static Map<String, Long> countByDept(List<Employee> staff) {
-    // TODO: реализуй (только Stream API, без for/if/reduce/parallel)
-    throw new UnsupportedOperationException("TODO: реализуй");
+    return staff.stream()
+            .collect(Collectors.groupingBy(Employee::getDept, Collectors.counting()));
   }
 }

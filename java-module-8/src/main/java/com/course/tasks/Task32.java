@@ -8,17 +8,17 @@ public final class Task32 {
   private Task32() {}
 
   /**
-   * Возвращает первое число, строго большее заданного порога, или {@link Optional#empty()},
+   * Возвращает первое число, строго большее заданного порога, или Optional.empty(),
    * если такого числа нет.
    *
-   * <p>Примеры:
-   * <ul>
-   *   <li>{@code firstGreaterThan(List.of(1, 5, 3, 8), 4) -> Optional[5]}</li>
-   *   <li>{@code firstGreaterThan(List.of(1, 2, 3), 10) -> Optional.empty}</li>
-   * </ul>
+   * Примеры:
+   *   firstGreaterThan(List.of(1, 5, 3, 8), 4) -> Optional[5]
+   *   firstGreaterThan(List.of(1, 2, 3), 10) -> Optional.empty
    */
+
   public static Optional<Integer> firstGreaterThan(List<Integer> numbers, int limit) {
-    // TODO: реализуй (только Stream API, без for/if/reduce/parallel)
-    throw new UnsupportedOperationException("TODO: реализуй");
+    return numbers.stream()
+            .filter(n -> n > limit)
+            .findFirst();
   }
 }

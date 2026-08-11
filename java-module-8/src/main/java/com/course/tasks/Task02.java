@@ -1,30 +1,29 @@
 package com.course.tasks;
 
 /**
- * Task02 — {@link Runnable}, печатающий приветствие в System.out.
+ * Task02 — Runnable, печатающий приветствие в System.out.
  */
 public final class Task02 {
 
   private Task02() {}
 
   /**
-   * Возвращает {@link Runnable}, который при вызове run() выводит в System.out строку
+   * Возвращает Runnable, который при вызове run() выводит в System.out строку
    * "Привет, {name}!".
    *
-   * <p>Пример: greeter("Ivan").run() печатает "Привет, Ivan!".
+   * Пример: greeter("Ivan").run() печатает "Привет, Ivan!".
    *
-   * <p>Anonymous class version (переписать лямбдой/method reference):
-   * <pre>
+   * Anonymous class version (переписать лямбдой/method reference):
+   *
    * new Runnable() {
-   *     &#64;Override
+   *     @Override
    *     public void run() {
    *         System.out.println("Привет, " + name + "!");
    *     }
    * };
-   * </pre>
    */
+
   public static Runnable greeter(String name) {
-    // TODO: реализуй (только Stream API, без for/if/reduce/parallel)
-    throw new UnsupportedOperationException("TODO: реализуй");
+    return () -> System.out.println("Привет, " + name + "!");
   }
 }

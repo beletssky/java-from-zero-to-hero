@@ -8,17 +8,15 @@ public final class Task20 {
   private Task20() {}
 
   /**
-   * Возвращает значение из {@link Optional} или бросает {@link NoSuchElementException}
-   * с сообщением {@code "значение отсутствует"}.
+   * Возвращает значение из Optional или бросает NoSuchElementException
+   * с сообщением "значение отсутствует".
    *
-   * <p>Примеры:
-   * <ul>
-   *   <li>{@code getOrThrow(Optional.of("ok")) -> "ok"}</li>
-   *   <li>{@code getOrThrow(Optional.empty()) -> NoSuchElementException("значение отсутствует")}</li>
-   * </ul>
+   * Примеры:
+   *   getOrThrow(Optional.of("ok")) -> "ok"
+   *   getOrThrow(Optional.empty()) -> NoSuchElementException("значение отсутствует")
    */
+
   public static String getOrThrow(Optional<String> value) {
-    // TODO: реализуй (только Stream API, без for/if/reduce/parallel)
-    throw new UnsupportedOperationException("TODO: реализуй");
+    return value.orElseThrow(() -> new NoSuchElementException("значение отсутствует"));
   }
 }

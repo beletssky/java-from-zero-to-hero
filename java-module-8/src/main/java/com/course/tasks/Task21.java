@@ -9,23 +9,24 @@ public final class Task21 {
   private Task21() {}
 
   /**
-   * Возвращает город пользователя. Любое из звеньев цепочки может быть {@code null}:
-   * сам {@code user}, {@code user.getAddress()} или {@code address.getCity()}.
-   * Если хотя бы одно звено отсутствует — возвращается {@code "город неизвестен"}.
+   * Возвращает город пользователя. Любое из звеньев цепочки может быть null:
+   * сам user, user.getAddress() или address.getCity().
+   * Если хотя бы одно звено отсутствует — возвращается "город неизвестен".
    *
-   * <p>Флагман блока: лестница null-проверок из 8 строк превращается в одну цепочку
-   * {@link Optional#ofNullable(Object)} + {@code map} + {@code orElse}, без единого {@code if}.
+   * Флагман блока: лестница null-проверок из 8 строк превращается в одну цепочку
+   * Optional.ofNullable(Object) + map + orElse, без единого if.
    *
-   * <p>Примеры:
-   * <ul>
-   *   <li>{@code cityOf(null) -> "город неизвестен"}</li>
-   *   <li>{@code cityOf(new User("Anna", null)) -> "город неизвестен"}</li>
-   *   <li>{@code cityOf(new User("Anna", new Address(null))) -> "город неизвестен"}</li>
-   *   <li>{@code cityOf(new User("Anna", new Address("Kyiv"))) -> "Kyiv"}</li>
-   * </ul>
+   * Примеры:
+   *   cityOf(null) -> "город неизвестен"
+   *   cityOf(new User("Anna", null)) -> "город неизвестен"
+   *   cityOf(new User("Anna", new Address(null))) -> "город неизвестен"
+   *   cityOf(new User("Anna", new Address("Kyiv"))) -> "Kyiv"
    */
+
   public static String cityOf(User user) {
-    // TODO: реализуй (только Stream API, без for/if/reduce/parallel)
-    throw new UnsupportedOperationException("TODO: реализуй");
+    return Optional.ofNullable(user)
+            .map(User::getAddress)
+            .map(Address::getCity)
+            .orElse("город неизвестен");
   }
 }

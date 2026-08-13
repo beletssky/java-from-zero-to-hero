@@ -1,5 +1,6 @@
 package com.course.tasks;
 
+import java.util.ArrayList;
 import java.util.List;
 import java.util.function.Supplier;
 
@@ -27,7 +28,6 @@ public final class Task06 {
    * </pre>
    */
   public static Supplier<List<String>> listFactory() {
-    // TODO: реализуй (только Stream API, без for/if/reduce/parallel)
-    throw new UnsupportedOperationException("TODO: реализуй");
+    return ArrayList::new;
   }
 }

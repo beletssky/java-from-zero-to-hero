@@ -21,7 +21,8 @@ public final class Task39 {
    * </ul>
    */
   public static Map<String, Long> countByDept(List<Employee> staff) {
-    // TODO: реализуй (только Stream API, без for/if/reduce/parallel)
-    throw new UnsupportedOperationException("TODO: реализуй");
+    return staff
+            .stream()
+            .collect(Collectors.groupingBy(Employee::getDept, Collectors.counting()));
   }
 }

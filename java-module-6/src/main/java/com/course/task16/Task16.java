@@ -10,7 +10,14 @@ import java.util.Set;
 public class Task16 {
 
   public Set<Character> uniqueLetters(String s) {
-    // TODO: реализуй
-    throw new UnsupportedOperationException("TODO: реализуй");
+    if (s == null) {
+      throw new IllegalArgumentException();
+    }
+    Set<Character> set = new HashSet<>();
+    for (Character c : s.toCharArray()) {
+      if (c.equals(' ')) continue; {};
+      set.add(Character.toLowerCase(c));
+    }
+    return set;
   }
 }

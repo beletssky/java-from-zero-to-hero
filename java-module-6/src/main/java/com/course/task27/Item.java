@@ -1,5 +1,7 @@
 package com.course.task27;
 
+import java.util.Objects;
+
 /**
  * Item: товар склада с именем и количеством.
  * Используется как значение в InventoryManager (Task27).
@@ -10,40 +12,37 @@ public class Item {
   private int quantity;
 
   public Item(String name, int quantity) {
-    // TODO: реализуй
-    throw new UnsupportedOperationException("TODO: реализуй");
+    this.name = name;
+    this.quantity = quantity;
   }
 
   public String getName() {
-    // TODO: реализуй
-    throw new UnsupportedOperationException("TODO: реализуй");
+    return name;
   }
 
   public int getQuantity() {
-    // TODO: реализуй
-    throw new UnsupportedOperationException("TODO: реализуй");
+    return quantity;
   }
 
   public void setQuantity(int quantity) {
-    // TODO: реализуй
-    throw new UnsupportedOperationException("TODO: реализуй");
+    this.quantity = quantity;
   }
 
   @Override
   public boolean equals(Object o) {
-    // TODO: реализуй
-    throw new UnsupportedOperationException("TODO: реализуй");
+    if (this == o) return true;
+    if (o == null || getClass() != o.getClass()) return false;
+    Item item = (Item) o;
+      return false;
   }
 
   @Override
   public int hashCode() {
-    // TODO: реализуй
-    throw new UnsupportedOperationException("TODO: реализуй");
+    return Objects.hash(name);
   }
 
   @Override
   public String toString() {
-    // TODO: реализуй
-    throw new UnsupportedOperationException("TODO: реализуй");
+    return "Item{name='" + name + "', quantity=" + quantity + '}';
   }
 }

@@ -18,7 +18,9 @@ public final class Task46 {
    * </ul>
    */
   public static List<Integer> flatten(List<List<Integer>> nested) {
-    // TODO: реализуй (только Stream API, без for/if/reduce/parallel)
-    throw new UnsupportedOperationException("TODO: реализуй");
+    return nested
+            .stream()
+            .flatMap(List::stream)
+            .toList();
   }
 }

@@ -18,7 +18,6 @@ public final class Task20 {
    * </ul>
    */
   public static String getOrThrow(Optional<String> value) {
-    // TODO: реализуй (только Stream API, без for/if/reduce/parallel)
-    throw new UnsupportedOperationException("TODO: реализуй");
+    return value.orElseThrow(() -> new NoSuchElementException("значение отсутствует"));
   }
 }

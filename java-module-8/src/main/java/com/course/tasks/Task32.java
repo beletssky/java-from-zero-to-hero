@@ -18,7 +18,8 @@ public final class Task32 {
    * </ul>
    */
   public static Optional<Integer> firstGreaterThan(List<Integer> numbers, int limit) {
-    // TODO: реализуй (только Stream API, без for/if/reduce/parallel)
-    throw new UnsupportedOperationException("TODO: реализуй");
+    return numbers.stream()
+            .filter(number -> number > limit)
+            .findFirst();
   }
 }

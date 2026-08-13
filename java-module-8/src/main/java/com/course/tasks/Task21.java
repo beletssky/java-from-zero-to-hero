@@ -25,7 +25,6 @@ public final class Task21 {
    * </ul>
    */
   public static String cityOf(User user) {
-    // TODO: реализуй (только Stream API, без for/if/reduce/parallel)
-    throw new UnsupportedOperationException("TODO: реализуй");
+    return Optional.ofNullable(user).map(User::getAddress).map(Address::getCity).orElse("город неизвестен");
   }
 }

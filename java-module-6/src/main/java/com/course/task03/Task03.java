@@ -12,27 +12,31 @@ public class Task03 {
   private List<Item> items = new ArrayList<>();
 
   public void add(Item i) {
-    // TODO: реализуй
-    throw new UnsupportedOperationException("TODO: реализуй");
+    items.add(i);
   }
 
   public void removeByName(String name) {
-    // TODO: реализуй
-    throw new UnsupportedOperationException("TODO: реализуй");
+    for (Item item : items) {
+      if (item.getName().equals(name)) {
+        items.remove(item);
+        break;
+      }
+    }
   }
 
   public long total() {
-    // TODO: реализуй
-    throw new UnsupportedOperationException("TODO: реализуй");
+    long total = 0;
+    for (Item item : items) {
+      total += item.getPriceKopecks();
+    }
+    return total;
   }
 
   public int size() {
-    // TODO: реализуй
-    throw new UnsupportedOperationException("TODO: реализуй");
+    return items.size();
   }
 
   public List<Item> items() {
-    // TODO: реализуй
-    throw new UnsupportedOperationException("TODO: реализуй");
+    return new ArrayList<>(items);
   }
 }

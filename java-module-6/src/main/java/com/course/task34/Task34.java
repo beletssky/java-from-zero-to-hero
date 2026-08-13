@@ -1,5 +1,7 @@
 package com.course.task34;
 
+import java.util.Collections;
+import java.util.Comparator;
 import java.util.List;
 
 /**
@@ -9,7 +11,11 @@ import java.util.List;
 public class Task34 {
 
   public void sortUsers(List<User> users) {
-    // TODO: реализуй
-    throw new UnsupportedOperationException("TODO: реализуй");
+    Collections.sort(users, new Comparator<User>() {
+      @Override
+      public int compare(User o1, User o2) {
+        return o1.getName().compareTo(o2.getName());
+      }
+    });
   }
 }

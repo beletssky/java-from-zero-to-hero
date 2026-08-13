@@ -1,5 +1,6 @@
 package com.course.tasks;
 
+import java.util.Comparator;
 import java.util.function.Predicate;
 
 /**
@@ -25,7 +26,6 @@ public final class Task04 {
    * </pre>
    */
   public static Predicate<Integer> isEven() {
-    // TODO: реализуй (только Stream API, без for/if/reduce/parallel)
-    throw new UnsupportedOperationException("TODO: реализуй");
+    return i -> i % 2 == 0;
   }
 }

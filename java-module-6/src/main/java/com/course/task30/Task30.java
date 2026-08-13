@@ -9,7 +9,10 @@ import java.util.Map;
 public class Task30 {
 
   public int sumValues(Map<String, Integer> map) {
-    // TODO: реализуй
-    throw new UnsupportedOperationException("TODO: реализуй");
+    int sum = 0;
+    for (Map.Entry<String, Integer> entry : map.entrySet()) {
+      sum += entry.getValue();
+    }
+    return sum;
   }
 }

@@ -22,7 +22,8 @@ public final class Task40 {
    * </ul>
    */
   public static Map<String, List<String>> namesByDept(List<Employee> staff) {
-    // TODO: реализуй (только Stream API, без for/if/reduce/parallel)
-    throw new UnsupportedOperationException("TODO: реализуй");
+    return staff
+            .stream()
+            .collect(Collectors.groupingBy(Employee::getDept,  Collectors.mapping(Employee::getName, Collectors.toList())));
   }
 }

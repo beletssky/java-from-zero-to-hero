@@ -13,7 +13,8 @@ public class Task14 {
    * positiveAndEven().test(-2) -> false.
    */
   public static Predicate<Integer> positiveAndEven() {
-    // TODO: реализуй (только Stream API, без for/if/reduce/parallel)
-    throw new UnsupportedOperationException("TODO: реализуй");
+    Predicate<Integer> isPositive = value -> value > 0;
+    Predicate<Integer> isEven = value -> value % 2 == 0;
+    return isPositive.and(isEven);
   }
 }

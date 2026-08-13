@@ -12,7 +12,6 @@ public class Task10 {
    * Пример: keep(List.of("a","bb","ccc"), s -> s.length() > 1) -> ["bb","ccc"].
    */
   public static List<String> keep(List<String> items, Predicate<String> p) {
-    // TODO: реализуй (только Stream API, без for/if/reduce/parallel)
-    throw new UnsupportedOperationException("TODO: реализуй");
+    return items.stream().filter(p).toList();
   }
 }

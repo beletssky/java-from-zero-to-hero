@@ -1,5 +1,6 @@
 package com.course.task07;
 
+import java.util.ArrayList;
 import java.util.List;
 
 /**
@@ -9,7 +10,16 @@ import java.util.List;
 public class Task07 {
 
   public List<String> removeDuplicates(List<String> input) {
-    // TODO: реализуй
-    throw new UnsupportedOperationException("TODO: реализуй");
+    List<String> result = new ArrayList<>();
+    if (input.size() < 2) {
+      return input;
+    }
+    for (String str : input) {
+      if (result.contains(str)) continue;{
+        result.add(str);
+      }
+    }
+
+    return result;
   }
 }

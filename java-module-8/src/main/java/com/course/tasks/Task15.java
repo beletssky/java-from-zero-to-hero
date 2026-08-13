@@ -16,7 +16,6 @@ public final class Task15 {
    * </ul>
    */
   public static Optional<String> wrap(String s) {
-    // TODO: реализуй (только Stream API, без for/if/reduce/parallel)
-    throw new UnsupportedOperationException("TODO: реализуй");
+    return Optional.ofNullable(s);
   }
 }

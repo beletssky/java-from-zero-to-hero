@@ -20,7 +20,8 @@ public final class Task44 {
    * </ul>
    */
   public static Map<Integer, List<String>> byWordLength(List<String> words) {
-    // TODO: реализуй (только Stream API, без for/if/reduce/parallel)
-    throw new UnsupportedOperationException("TODO: реализуй");
+    return words
+            .stream()
+            .collect(Collectors.groupingBy(String::length));
   }
 }

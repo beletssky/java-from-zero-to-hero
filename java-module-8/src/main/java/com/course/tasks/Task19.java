@@ -18,7 +18,6 @@ public final class Task19 {
    * </ul>
    */
   public static void ifPresentPrint(Optional<String> value, Consumer<String> out) {
-    // TODO: реализуй (только Stream API, без for/if/reduce/parallel)
-    throw new UnsupportedOperationException("TODO: реализуй");
+    value.ifPresent(out);
   }
 }

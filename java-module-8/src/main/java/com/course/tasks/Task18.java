@@ -18,7 +18,6 @@ public final class Task18 {
    * </ul>
    */
   public static Optional<Integer> onlyAdult(Optional<Integer> age) {
-    // TODO: реализуй (только Stream API, без for/if/reduce/parallel)
-    throw new UnsupportedOperationException("TODO: реализуй");
+    return age.filter(integer -> integer >= 18);
   }
 }

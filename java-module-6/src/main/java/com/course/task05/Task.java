@@ -10,40 +10,36 @@ public class Task {
   private boolean done;
 
   public Task(String title) {
-    // TODO: реализуй
-    throw new UnsupportedOperationException("TODO: реализуй");
+    this.title = title;
+    this.done = false;
   }
 
   public String getTitle() {
-    // TODO: реализуй
-    throw new UnsupportedOperationException("TODO: реализуй");
+    return title;
   }
 
   public boolean isDone() {
-    // TODO: реализуй
-    throw new UnsupportedOperationException("TODO: реализуй");
+    return done;
   }
 
   public void setDone(boolean done) {
-    // TODO: реализуй
-    throw new UnsupportedOperationException("TODO: реализуй");
+    this.done = done;
   }
 
   @Override
   public boolean equals(Object o) {
-    // TODO: реализуй
-    throw new UnsupportedOperationException("TODO: реализуй");
+      if (this == o) return true;
+      if (!(o instanceof Task task)) return false;
+      return this.title.equals(task.title);
   }
 
   @Override
   public int hashCode() {
-    // TODO: реализуй
-    throw new UnsupportedOperationException("TODO: реализуй");
+    return title.hashCode();
   }
 
   @Override
   public String toString() {
-    // TODO: реализуй
-    throw new UnsupportedOperationException("TODO: реализуй");
+    return "Task{title=" + title + ", done=" + done + '}';
   }
 }

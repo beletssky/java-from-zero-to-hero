@@ -33,7 +33,8 @@ public final class Task45 {
    * </ul>
    */
   public static Map<String, Long> wordFrequency(List<String> words) {
-    // TODO: реализуй (только Stream API, без for/if/reduce/parallel)
-    throw new UnsupportedOperationException("TODO: реализуй");
+    return words
+            .stream()
+            .collect(Collectors.groupingBy(String::toString, Collectors.counting()));
   }
 }

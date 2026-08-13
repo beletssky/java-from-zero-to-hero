@@ -1,5 +1,7 @@
 package com.course.task06;
 
+import java.util.ArrayList;
+import java.util.Collections;
 import java.util.List;
 
 /**
@@ -9,12 +11,16 @@ import java.util.List;
 public class Task06 {
 
   public List<Integer> reverse(List<Integer> input) {
-    // TODO: реализуй
-    throw new UnsupportedOperationException("TODO: реализуй");
+    if  (input == null || input.isEmpty() || input.size() == 1) {
+      return input;
+    }
+
+    List<Integer> list = new ArrayList<>(input);
+    Collections.reverse(list);
+    return list;
   }
 
   public void reverseInPlace(List<Integer> input) {
-    // TODO: реализуй
-    throw new UnsupportedOperationException("TODO: реализуй");
+    Collections.reverse(input);
   }
 }

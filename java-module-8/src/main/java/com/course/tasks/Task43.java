@@ -23,7 +23,8 @@ public final class Task43 {
    * </ul>
    */
   public static Map<String, Double> avgSalaryByDept(List<Employee> staff) {
-    // TODO: реализуй (только Stream API, без for/if/reduce/parallel)
-    throw new UnsupportedOperationException("TODO: реализуй");
+    return staff
+            .stream()
+            .collect(Collectors.groupingBy(Employee::getDept, Collectors.averagingInt(Employee::getSalary)));
   }
 }

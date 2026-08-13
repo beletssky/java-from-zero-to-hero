@@ -13,7 +13,10 @@ public final class Task25 {
    * <p>Пример: {@code longNamesUpper(List.of("Al", "Bob", "Carol", "Dave")) -> ["CAROL", "DAVE"]}
    */
   public static List<String> longNamesUpper(List<String> names) {
-    // TODO: реализуй (только Stream API, без for/if/reduce/parallel)
-    throw new UnsupportedOperationException("TODO: реализуй");
+    return names
+            .stream()
+            .filter(String -> String.length() >= 3)
+            .map(String::toUpperCase)
+            .toList();
   }
 }

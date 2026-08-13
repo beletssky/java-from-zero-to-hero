@@ -1,5 +1,7 @@
 package com.course.tasks;
 
+import java.util.Comparator;
+
 /**
  * Task02 — {@link Runnable}, печатающий приветствие в System.out.
  */
@@ -24,7 +26,6 @@ public final class Task02 {
    * </pre>
    */
   public static Runnable greeter(String name) {
-    // TODO: реализуй (только Stream API, без for/if/reduce/parallel)
-    throw new UnsupportedOperationException("TODO: реализуй");
+    return () -> System.out.println("Привет, " + name + "!");
   }
 }

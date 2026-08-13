@@ -1,5 +1,6 @@
 package com.course.task20;
 
+import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
@@ -10,7 +11,10 @@ import java.util.Map;
 public class Task20 {
 
   public Map<String, Integer> countWords(List<String> words) {
-    // TODO: реализуй
-    throw new UnsupportedOperationException("TODO: реализуй");
+    Map<String, Integer> map = new HashMap<>();
+    for (String word : words) {
+      map.put(word, map.getOrDefault(word, 0) + 1);
+    }
+    return map;
   }
 }

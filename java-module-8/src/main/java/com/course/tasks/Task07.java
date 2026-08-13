@@ -27,7 +27,6 @@ public final class Task07 {
    * </pre>
    */
   public static Comparator<Employee> bySalary() {
-    // TODO: реализуй (только Stream API, без for/if/reduce/parallel)
-    throw new UnsupportedOperationException("TODO: реализуй");
+    return Comparator.comparing(Employee::getSalary);
   }
 }

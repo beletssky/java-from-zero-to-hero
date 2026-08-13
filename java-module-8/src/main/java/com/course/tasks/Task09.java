@@ -11,7 +11,6 @@ public class Task09 {
    * Пример: measure("hello", String::length) -> 5.
    */
   public static int measure(String s, Function<String, Integer> f) {
-    // TODO: реализуй (только Stream API, без for/if/reduce/parallel)
-    throw new UnsupportedOperationException("TODO: реализуй");
+    return f.apply(s);
   }
 }

@@ -11,7 +11,9 @@ import java.util.Set;
 public class Task11 {
 
   public Set<String> unique(List<String> input) {
-    // TODO: реализуй
-    throw new UnsupportedOperationException("TODO: реализуй");
+    if  (input == null || input.isEmpty()) {
+      return new HashSet<>();
+    }
+    return new HashSet<>(input);
   }
 }

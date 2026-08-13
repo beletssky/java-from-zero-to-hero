@@ -1,7 +1,6 @@
 package com.course.task25;
 
-import java.util.List;
-import java.util.TreeMap;
+import java.util.*;
 
 /**
  * Task25 (SortedScoreBoard): хранит результаты участников, отсортированные по имени.
@@ -12,22 +11,24 @@ public class Task25 {
   private TreeMap<String, Integer> scores = new TreeMap<>();
 
   public void set(String name, int score) {
-    // TODO: реализуй
-    throw new UnsupportedOperationException("TODO: реализуй");
+    this.scores.put(name, score);
   }
 
   public Integer get(String name) {
-    // TODO: реализуй
-    throw new UnsupportedOperationException("TODO: реализуй");
+        return scores.get(name);
   }
 
   public String firstName() {
-    // TODO: реализуй
-    throw new UnsupportedOperationException("TODO: реализуй");
+    return scores.firstKey();
   }
 
   public List<String> allNames() {
-    // TODO: реализуй
-    throw new UnsupportedOperationException("TODO: реализуй");
+    Set<String> names = scores.keySet();
+    List<String> list = new ArrayList<>();
+    for (String name : names) {
+      list.add(name);
+      list.sort(String.CASE_INSENSITIVE_ORDER);
+    }
+    return list;
   }
 }

@@ -1,5 +1,7 @@
 package com.course.task24;
 
+import java.util.ArrayList;
+import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
@@ -10,7 +12,11 @@ import java.util.Map;
 public class Task24 {
 
   public Map<Integer, List<String>> groupByLength(List<String> input) {
-    // TODO: реализуй
-    throw new UnsupportedOperationException("TODO: реализуй");
-  }
-}
+    Map<Integer, List<String>> map = new HashMap<>();
+    for (String s : input) {
+      int length = s.length();
+      map.computeIfAbsent(length, key -> new ArrayList<>()).add(s);
+    }
+      return map;
+      }
+    }

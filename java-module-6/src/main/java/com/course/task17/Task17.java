@@ -12,22 +12,27 @@ public class Task17 {
   private Set<String> blocked = new HashSet<>();
 
   public void block(String email) {
-    // TODO: реализуй
-    throw new UnsupportedOperationException("TODO: реализуй");
+    if (email != null){
+      blocked.add(email);
+    }
   }
 
   public boolean isBlocked(String email) {
-    // TODO: реализуй
-    throw new UnsupportedOperationException("TODO: реализуй");
+    if (blocked.contains(email)) return true;
+    return false;
   }
 
   public void unblock(String email) {
-    // TODO: реализуй
-    throw new UnsupportedOperationException("TODO: реализуй");
+    if (blocked.contains(email)){
+      blocked.remove(email);
+    }
   }
 
   public Set<String> allBlocked() {
-    // TODO: реализуй
-    throw new UnsupportedOperationException("TODO: реализуй");
+    Set<String> set = new HashSet<>();
+    for (String email : blocked) {
+      set.add(email);
+    }
+    return set;
   }
 }

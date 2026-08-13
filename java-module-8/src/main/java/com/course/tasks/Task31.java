@@ -16,7 +16,8 @@ public final class Task31 {
    * <p>Пример: {@code allAdults([Employee(age=25), Employee(age=30)]) -> true}
    */
   public static boolean allAdults(List<Employee> staff) {
-    // TODO: реализуй (только Stream API, без for/if/reduce/parallel)
-    throw new UnsupportedOperationException("TODO: реализуй");
+    return staff
+            .stream()
+            .allMatch(employee -> employee.getAge() >= 18);
   }
 }

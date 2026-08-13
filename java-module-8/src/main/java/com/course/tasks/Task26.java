@@ -1,6 +1,8 @@
 package com.course.tasks;
 
+import java.util.ArrayList;
 import java.util.List;
+import java.util.Optional;
 
 public final class Task26 {
 
@@ -13,7 +15,10 @@ public final class Task26 {
    * <p>Пример: {@code sorted(List.of("banana", "apple", "cherry")) -> ["apple", "banana", "cherry"]}
    */
   public static List<String> sorted(List<String> words) {
-    // TODO: реализуй (только Stream API, без for/if/reduce/parallel)
-    throw new UnsupportedOperationException("TODO: реализуй");
+    return Optional.ofNullable(words)
+            .orElse(new ArrayList<>())
+            .stream()
+            .sorted()
+            .toList();
   }
 }

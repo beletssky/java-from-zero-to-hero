@@ -1,5 +1,6 @@
 package com.course.tasks;
 
+import java.util.Arrays;
 import java.util.List;
 
 public final class Task47 {
@@ -19,7 +20,12 @@ public final class Task47 {
    * </ul>
    */
   public static List<String> uniqueWords(List<String> sentences) {
-    // TODO: реализуй (только Stream API, без for/if/reduce/parallel)
-    throw new UnsupportedOperationException("TODO: реализуй");
+    return sentences
+            .stream()
+            .flatMap(a -> Arrays.stream(a.toLowerCase().split(" ")))
+            .filter(b -> !b.isEmpty())
+            .distinct()
+            .sorted()
+            .toList();
   }
 }

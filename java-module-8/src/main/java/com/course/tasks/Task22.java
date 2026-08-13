@@ -19,7 +19,6 @@ public final class Task22 {
    * </ul>
    */
   public static Optional<Employee> findByName(List<Employee> staff, String name) {
-    // TODO: реализуй (только Stream API, без for/if/reduce/parallel)
-    throw new UnsupportedOperationException("TODO: реализуй");
+    return staff.stream().filter(e -> e.getName().equals(name)).findFirst();
   }
 }

@@ -14,7 +14,10 @@ public final class Task29 {
    * <p>Пример: {@code page(List.of("a", "b", "c", "d", "e"), 1, 2) -> ["c", "d"]}
    */
   public static List<String> page(List<String> items, int page, int size) {
-    // TODO: реализуй (только Stream API, без for/if/reduce/parallel)
-    throw new UnsupportedOperationException("TODO: реализуй");
+    return items
+            .stream()
+            .skip((long) page * size)
+            .limit(size)
+            .toList();
   }
 }

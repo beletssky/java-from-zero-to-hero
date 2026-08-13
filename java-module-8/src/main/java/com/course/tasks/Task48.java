@@ -2,6 +2,8 @@ package com.course.tasks;
 
 import com.course.model.Item;
 import com.course.model.Order;
+
+import java.util.Arrays;
 import java.util.List;
 import java.util.Set;
 import java.util.stream.Collectors;
@@ -21,7 +23,10 @@ public final class Task48 {
    * </ul>
    */
   public static Set<String> allProducts(List<Order> orders) {
-    // TODO: реализуй (только Stream API, без for/if/reduce/parallel)
-    throw new UnsupportedOperationException("TODO: реализуй");
+    return orders
+            .stream()
+            .flatMap(order -> order.getItems().stream())
+            .map(Item::getName)
+            .collect(Collectors.toSet());
   }
 }

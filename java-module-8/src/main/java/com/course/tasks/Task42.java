@@ -20,7 +20,8 @@ public final class Task42 {
    * </ul>
    */
   public static String prettyList(List<String> names) {
-    // TODO: реализуй (только Stream API, без for/if/reduce/parallel)
-    throw new UnsupportedOperationException("TODO: реализуй");
+    return names
+            .stream()
+            .collect(Collectors.joining(", ", "[", "]"));
   }
 }

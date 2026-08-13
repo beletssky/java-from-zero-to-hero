@@ -26,7 +26,6 @@ public final class Task05 {
    * </pre>
    */
   public static Function<String, String> toUpper() {
-    // TODO: реализуй (только Stream API, без for/if/reduce/parallel)
-    throw new UnsupportedOperationException("TODO: реализуй");
+    return String::toUpperCase;
   }
 }

@@ -12,27 +12,37 @@ public class Task05 {
   private List<Task> tasks = new ArrayList<>();
 
   public void add(String title) {
-    // TODO: реализуй
-    throw new UnsupportedOperationException("TODO: реализуй");
+    tasks.add(new Task(title));
   }
 
   public void markDone(int index) {
-    // TODO: реализуй
-    throw new UnsupportedOperationException("TODO: реализуй");
+    if (index < tasks.size()) {
+      tasks.get(index).setDone(true);
+    }
   }
 
   public List<Task> getDone() {
-    // TODO: реализуй
-    throw new UnsupportedOperationException("TODO: реализуй");
+    List<Task> done = new ArrayList<>();
+    for (Task task : tasks) {
+      if (task.isDone()) {
+        done.add(task);
+      }
+    }
+    return done;
   }
 
   public List<Task> getPending() {
-    // TODO: реализуй
-    throw new UnsupportedOperationException("TODO: реализуй");
+    List<Task> pendingTasks = new ArrayList<>();
+    for (Task task : tasks) {
+      if (!task.isDone()) {
+        pendingTasks.add(task);
+      }
+    }
+    return pendingTasks;
   }
 
-  public void clearDone() {
-    // TODO: реализуй
-    throw new UnsupportedOperationException("TODO: реализуй");
-  }
+    public void clearDone() {
+      tasks.removeIf(Task::isDone);
+    }
+
 }

@@ -10,7 +10,14 @@ import java.util.List;
 public class Task29 {
 
   public void removeShort(List<String> input, int minLen) {
-    // TODO: реализуй
-    throw new UnsupportedOperationException("TODO: реализуй");
+    if (minLen < 0) {
+      throw  new IllegalArgumentException();
+    }
+    Iterator<String> it = input.iterator();
+    while (it.hasNext()) {
+      if (it.next().length() < minLen) {
+        it.remove();
+      }
+    }
   }
 }

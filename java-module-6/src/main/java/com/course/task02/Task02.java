@@ -1,7 +1,6 @@
 package com.course.task02;
 
-import java.util.ArrayList;
-import java.util.List;
+import java.util.*;
 
 /**
  * Статистика по списку чисел.
@@ -12,27 +11,35 @@ public class Task02 {
   private List<Integer> nums = new ArrayList<>();
 
   public void add(int n) {
-    // TODO: реализуй
-    throw new UnsupportedOperationException("TODO: реализуй");
+    nums.add(n);
   }
 
   public int sum() {
-    // TODO: реализуй
-    throw new UnsupportedOperationException("TODO: реализуй");
+    int sum = 0;
+    for (int n : nums) {
+      sum += n;
+    }
+    return sum;
   }
 
   public double average() {
-    // TODO: реализуй
-    throw new UnsupportedOperationException("TODO: реализуй");
+    if (nums.isEmpty()) {
+      return 0.0;
+    }
+    return (double) sum() / nums.size();
   }
 
   public int max() {
-    // TODO: реализуй
-    throw new UnsupportedOperationException("TODO: реализуй");
+    if (nums == null || nums.isEmpty()){
+      throw new NoSuchElementException();
+    }
+    return Collections.max(nums);
   }
 
   public int min() {
-    // TODO: реализуй
-    throw new UnsupportedOperationException("TODO: реализуй");
+    if (nums == null || nums.isEmpty()){
+      throw new NoSuchElementException();
+    }
+    return Collections.min(nums);
   }
 }

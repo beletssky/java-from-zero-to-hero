@@ -30,7 +30,6 @@ public final class Task08 {
    * </pre>
    */
   public static Comparator<Employee> byDeptThenName() {
-    // TODO: реализуй (только Stream API, без for/if/reduce/parallel)
-    throw new UnsupportedOperationException("TODO: реализуй");
+    return Comparator.comparing(Employee::getDept).thenComparing(Employee::getName);
   }
 }

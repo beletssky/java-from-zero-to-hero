@@ -25,7 +25,6 @@ public final class Task01 {
    * </pre>
    */
   public static Comparator<String> byLength() {
-    // TODO: реализуй (только Stream API, без for/if/reduce/parallel)
-    throw new UnsupportedOperationException("TODO: реализуй");
+    return Comparator.comparing(String::length);
   }
 }

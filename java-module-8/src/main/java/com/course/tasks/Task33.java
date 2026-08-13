@@ -15,7 +15,9 @@ public final class Task33 {
    * <p>Пример: {@code totalLength(List.of("ab", "cde", "f")) -> 6}
    */
   public static int totalLength(List<String> words) {
-    // TODO: реализуй (только Stream API, без for/if/reduce/parallel)
-    throw new UnsupportedOperationException("TODO: реализуй");
+    return words
+            .stream()
+            .mapToInt(String::length)
+            .sum();
   }
 }

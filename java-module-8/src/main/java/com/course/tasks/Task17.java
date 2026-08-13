@@ -17,7 +17,6 @@ public final class Task17 {
    * </ul>
    */
   public static Optional<Integer> nameLength(Optional<String> name) {
-    // TODO: реализуй (только Stream API, без for/if/reduce/parallel)
-    throw new UnsupportedOperationException("TODO: реализуй");
+    return name.map(String::length);
   }
 }

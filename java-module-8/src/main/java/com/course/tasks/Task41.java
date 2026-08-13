@@ -29,7 +29,8 @@ public final class Task41 {
    * </ul>
    */
   public static Map<Boolean, List<Employee>> richAndPoor(List<Employee> staff, int threshold) {
-    // TODO: реализуй (только Stream API, без for/if/reduce/parallel)
-    throw new UnsupportedOperationException("TODO: реализуй");
+    return staff
+            .stream()
+            .collect(Collectors.partitioningBy(employee -> employee.getSalary() >= threshold));
   }
 }
